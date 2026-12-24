@@ -4,9 +4,9 @@ Seven projects whose code is private. Here is what each one does and the decisio
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Aqua Link](#aqua-link) | Motor control by phone call, app or schedule. Built with a friend | ESP32-S3, C++, GSM, KiCad |
-| [Kaapari](#kaapari) | Power monitoring app. Built with a friend | React Native, Expo, TypeScript |
-| [Eye Pilot](#eye-pilot) | Computer control by blinks and gaze. Built with a friend | MediaPipe, Electron, TypeScript |
+| [Aqua Link](#aqua-link) | Motor control by phone call, app or schedule. Built by me, tested by a friend | ESP32-S3, C++, GSM, KiCad |
+| [Kaapari](#kaapari) | Power monitoring app. Built by me, tested by a friend | React Native, Expo, TypeScript |
+| [Eye Pilot](#eye-pilot) | Computer control by blinks and gaze. Built by me, tested by a friend | MediaPipe, Electron, TypeScript |
 | [Thavvu](#thavvu) | Work site management | Flutter, Supabase, PostgreSQL |
 | [S&C ERP](#sc-erp) | Feed and stock ledger for shrimp farms | React, Zustand, Tailwind CSS |
 | [MRC Trades](#mrc-trades) | Online shop for live fish | React, TypeScript, TanStack Router |
@@ -14,7 +14,7 @@ Seven projects whose code is private. Here is what each one does and the decisio
 
 ## Aqua Link
 
-**Call the pump. Press 1.** *Built with a friend.*
+**Call the pump. Press 1.** *Built by me, tested by a friend.*
 
 The person who needs to stop a farm motor often isn't standing next to it. Aqua Link starts and stops it by app, phone menu or schedule.
 
@@ -26,7 +26,7 @@ The person who needs to stop a farm motor often isn't standing next to it. Aqua 
 
 ## Kaapari
 
-**A missing reading is not a power cut.** *Built with a friend.*
+**A missing reading is not a power cut.** *Built by me, tested by a friend.*
 
 If a monitor goes silent, did the power fail or did the signal? Kaapari shows mains and generator separately, each with its own reading and time.
 
@@ -38,7 +38,7 @@ If a monitor goes silent, did the power fail or did the signal? Kaapari shows ma
 
 ## Eye Pilot
 
-**Which blinks did you mean?** *Built with a friend.*
+**Which blinks did you mean?** *Built by me, tested by a friend.*
 
 People blink all day. A camera that obeys every blink is useless. Eye Pilot turns winks into skip, a long blink into play or pause, and a held gaze into scrolling.
 
